@@ -1,13 +1,15 @@
 package AFOS;
 
 
+import AFOS.content.FOSblocks;
+import AFOS.content.FOSTechTree;
 import arc.Events;
 import arc.util.Time;
 import mindustry.game.EventType;
 import mindustry.mod.Mod;
 import mindustry.ui.dialogs.BaseDialog;
 
-import AFOS.content.items;
+import AFOS.content.FOSitems;
 
 /**
  * From-Our-SkyMOD 主类
@@ -43,6 +45,8 @@ public class FOSMod extends Mod {
     @Override
     public void loadContent() {
         super.loadContent();  // 调用父类的内容加载方法
-        items.load();  // 加载自定义游戏内容oad();
+        FOSitems.load();  // 加载自定义游戏内容oad();
+        FOSblocks.load();// 加载自定义游戏内容
+        FOSTechTree.load();// 加载自定义游戏内容
     }
 }
